@@ -19,7 +19,7 @@
     "@rekog/mcp-nest": "^1.8.4",
     "axios": "^1.13.2",
     "jsonwebtoken": "^9.0.2",
-    "zod": "^3.25.76"
+    "zod": "^4.0.0"
   },
   "devDependencies": {
     "@nestjs/cli": "^11.0.10",
